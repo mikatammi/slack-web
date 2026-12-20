@@ -146,8 +146,8 @@ library
       Web.Slack.Prelude
       Web.Slack.AesonUtils
   build-depends:
-      aeson >= 2.0 && < 2.3
-    , base >= 4.11 && < 4.22
+      aeson >= 2.0 && < 2.4
+    , base >= 4.11 && < 4.23
     , base16-bytestring
     , bytestring
     , classy-prelude
@@ -160,7 +160,7 @@ library
     , hashable
     , http-api-data >= 0.3 && < 0.8
     , http-client >= 0.5 && < 0.8
-    , http-client-tls >= 0.3 && < 0.4
+    , http-client-tls >= 0.3 && < 0.5
     , megaparsec >= 5.0 && < 10
     , mono-traversable
     , mtl

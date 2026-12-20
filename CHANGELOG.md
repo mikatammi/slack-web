@@ -4,6 +4,8 @@
 
   Breaking change: `SlackAction` is now a record, and its `slackActionId` field
   is now a `Maybe SlackActionId` (previously it was a `SlackActionId`).
+* [#179](https://github.com/MercuryTechnologies/slack-web/pull/179)
+  Allow `aeson` 2.3, `base` 4.22 (GHC 9.14) and `http-client-tls` 0.4.
 
 # 2.3.0.0 (2026-10-09)
 * [#158](https://github.com/MercuryTechnologies/slack-web/pull/158),
